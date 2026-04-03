@@ -1,0 +1,20 @@
+# Environments
+venv/
+env/
+.venv/
+
+# Secrets
+.env
+
+# Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Other
+*.log
